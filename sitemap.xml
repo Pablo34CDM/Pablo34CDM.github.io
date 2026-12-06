@@ -4,12 +4,32 @@
 
   <url>
        <loc>https://pablo34cdm.github.io/</loc>
-       <lastmod>2026-10-28T10:47:45+00:00</lastmod>
+       <lastmod>2026-12-06T10:06:35+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://pablo34cdm.github.io/index.html</loc>
+       <lastmod>2026-12-06T10:06:35+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://pablo34cdm.github.io/prog.html</loc>
+       <lastmod>2026-12-06T10:06:35+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://pablo34cdm.github.io/Punk-hardcore.html</loc>
+       <lastmod>2026-12-06T10:06:35+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://pablo34cdm.github.io/Rock%20alternativo.html</loc>
+       <lastmod>2026-12-06T10:06:35+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://pablo34cdm.github.io/enlaces</loc>
-       <lastmod>2026-10-28T10:47:45+00:00</lastmod>
+       <lastmod>2026-12-06T10:06:35+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
 </urlset>
